@@ -1,11 +1,28 @@
-Read ME
+# WebLibrary
 
-<h1>AM : it2022078</h1>
-<h2>George Oikonomou</h2>
+Small web library for adding and searching books, with an English/Greek interface.
 
-<h3>Introduction</h3>
+## Features
+- Add books, with form validation
+- Search by title, with paginated results
+- Switch between English and Greek
 
-use npm install to install the dependencies
-use npm start to start the server
+## Built with
+Node.js, Express, SQLite, and plain HTML, CSS and JavaScript.
 
-books.sqlite is the database file which gets created when the server is started and dummy data is inserted into it.
+## Run
+```bash
+npm install
+npm start
+```
+Open http://localhost:3000. The database `books.sqlite` is created with sample books on first start.
+
+## API
+| Method | Path | Description |
+|---|---|---|
+| GET | `/Library` | All books |
+| GET | `/books/:keyword` | Search by title |
+| POST | `/books` | Add a book (`author`, `title`, `genre`, `price`) |
+
+---
+[George Oikonomou](https://github.com/George-oikonomou). Built for the Web Programming course, Harokopio University of Athens.
